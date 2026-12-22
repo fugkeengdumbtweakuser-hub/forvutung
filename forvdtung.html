@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Chúc Mừng Sinh Nhật Vũ Đình Tùng 💙</title>
+  <meta name="description" content="Một món quà sinh nhật trực tuyến tinh tế dành riêng cho Vũ Đình Tùng." />
+
+  <!-- Google Fonts: Playfair Display, Manrope, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bgMain: '#F8FAFF',
+            pastelLight: '#EEF4FC',
+            pastelBlue: '#B7D1F2',
+            midBlue: '#89ACDB',
+            deepBlue: '#263D5C',
+            textMain: '#34445B',
+            textSub: '#8794A8',
+            accentPink: '#F1BFD0',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Manrope"', 'system-ui', 'sans-serif'],
+            hand: ['"Caveat"', 'cursive'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-main: #FFF7FA;
+      --pastel-light: #EEF4FC;
+      --pastel-blue: #93C5FD;
+      --mid-blue: #60A5FA;
+      --deep-blue: #1E3A5F;
+      --text-main: #2D3B52;
+      --text-sub: #64748B;
+      --accent-pink: #FF7EB3;
+      --accent-gold: #FFB84D;
+      --accent-violet: #A78BFA;
+      --accent-mint: #34D399;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      height: -webkit-fill-available;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #FFF5F8 0%, #EEF6FF 38%, #F3EEFF 72%, #FFF9EC 100%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+      min-height: -webkit-fill-available;
+      min-height: 100dvh;
+    }
+
+    /* Safe area padding for iPhone notch/home indicator */
+    .safe-top {
+      padding-top: max(1rem, env(safe-area-inset-top));
+    }
+    .safe-bottom {
+      padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+    }
+
+    /* Screen Transitions (GPU-accelerated, iOS 12+ compatible) */
+    .screen {
+      display: none;
+      opacity: 0;
+      -webkit-transform: translate3d(0, 14px, 0);
+      transform: translate3d(0, 14px, 0);
+      -webkit-transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), -webkit-transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      min-height: 100vh;
+      min-height: -webkit-fill-available;
+      min-height: 100dvh;
+      width: 100%;
+    }
+    .screen.active {
+      display: -webkit-flex;
+      display: flex;
+      -webkit-flex-direction: column;
+      flex-direction: column;
+    }
+    .screen.visible {
+      opacity: 1;
+      -webkit-transform: translate3d(0, 0, 0);
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Vibrant Gradient Text */
+    .vibrant-text {
+      background: linear-gradient(120deg, #FF5E99 0%, #7C5CFF 48%, #2E90FA 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #263D5C;
+    }
+
+    /* Vibrant Shimmer Button Effect */
+    .btn-vibrant {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FF6B9D 0%, #8B5CF6 52%, #3B82F6 100%);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px -6px rgba(139, 92, 246, 0.45), 0 4px 10px -2px rgba(255, 107, 157, 0.3);
+      -webkit-transition: -webkit-transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+    .btn-vibrant::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0) 100%);
+      -webkit-transform: translate3d(-160%, 0, 0) skewX(-22deg);
+      transform: translate3d(-160%, 0, 0) skewX(-22deg);
+      -webkit-animation: shimmerSweep 3.8s ease-in-out infinite;
+      animation: shimmerSweep 3.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .btn-vibrant:active {
+      -webkit-transform: scale(0.96);
+      transform: scale(0.96);
+    }
+    @-webkit-keyframes shimmerSweep {
+      0%, 55% { -webkit-transform: translate3d(-160%, 0, 0) skewX(-22deg); }
+      100% { -webkit-transform: translate3d(280%, 0, 0) skewX(-22deg); }
+    }
+    @keyframes shimmerSweep {
+      0%, 55% { transform: translate3d(-160%, 0, 0) skewX(-22deg); }
+      100% { transform: translate3d(280%, 0, 0) skewX(-22deg); }
+    }
+
+    /* Soft Ambient Blob Drift (GPU-composited, no heavy blur animation) */
+    @-webkit-keyframes blobDrift {
+      0%, 100% { -webkit-transform: translate3d(0, 0, 0) scale(1); }
+      50% { -webkit-transform: translate3d(18px, -20px, 0) scale(1.06); }
+    }
+    @keyframes blobDrift {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(18px, -20px, 0) scale(1.06); }
+    }
+    .ambient-blob {
+      will-change: transform;
+      -webkit-animation: blobDrift var(--blob-dur, 14s) ease-in-out infinite;
+      animation: blobDrift var(--blob-dur, 14s) ease-in-out infinite;
+      -webkit-animation-delay: var(--blob-delay, 0s);
+      animation-delay: var(--blob-delay, 0s);
+    }
+
+    /* Subtle Floating Particles */
+    @-webkit-keyframes floatSlow {
+      0%, 100% {
+        -webkit-transform: translate3d(0, 0, 0) rotate(0deg);
+        opacity: 0.45;
+      }
+      50% {
+        -webkit-transform: translate3d(8px, -22px, 0) rotate(8deg);
+        opacity: 0.92;
+      }
+    }
+    @keyframes floatSlow {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+        opacity: 0.45;
+      }
+      50% {
+        transform: translate3d(8px, -22px, 0) rotate(8deg);
+        opacity: 0.92;
+      }
+    }
+    .float-particle {
+      will-change: transform, opacity;
+      -webkit-animation: floatSlow var(--dur, 7s) ease-in-out infinite;
+      animation: floatSlow var(--dur, 7s) ease-in-out infinite;
+      -webkit-animation-delay: var(--delay, 0s);
+      animation-delay: var(--delay, 0s);
+    }
+
+    /* Subtle Fade Up Stagger */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .stagger-item {
+      opacity: 0;
+    }
+    .screen.visible .stagger-item {
+      animation: fadeSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: var(--d, 0s);
+    }
+
+    /* Equalizer Bars for Music Cards & Player */
+    @keyframes eqBar {
+      0%, 100% { height: 22%; }
+      50% { height: 92%; }
+    }
+    .eq-bar {
+      width: 3px;
+      border-radius: 99px;
+      background: currentColor;
+      height: 30%;
+      transition: height 0.25s ease;
+    }
+    .playing .eq-bar {
+      animation: eqBar var(--eq-dur, 0.9s) ease-in-out infinite;
+      animation-delay: var(--eq-delay, 0s);
+    }
+
+    /* Custom Range Sliders (Progress & Volume) */
+    input[type="range"].pastel-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: #DDE7F5;
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"].pastel-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #263D5C;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(38, 61, 92, 0.22);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].pastel-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+    input[type="range"].pastel-slider::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #263D5C;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(38, 61, 92, 0.22);
+      cursor: pointer;
+    }
+
+    /* 3D Envelope (Screen 04) */
+    .envelope-scene {
+      -webkit-perspective: 1100px;
+      perspective: 1100px;
+    }
+    .envelope-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      height: 224px;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+    .envelope-wrapper:not(.opened):hover {
+      transform: translateY(-4px);
+    }
+    .envelope-back {
+      position: absolute;
+      inset: 0;
+      background: #DCE8F8;
+      border-radius: 14px;
+      box-shadow: 0 18px 40px -15px rgba(38, 61, 92, 0.16);
+    }
+    .envelope-letter {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      height: 192px;
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 20px 22px;
+      border: 1px solid #EEF4FC;
+      box-shadow: 0 4px 16px rgba(38, 61, 92, 0.06);
+      transform: translateY(0);
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.28s, box-shadow 0.7s ease 0.28s;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .envelope-wrapper.opened .envelope-letter {
+      transform: translateY(-108px);
+      box-shadow: 0 16px 34px -8px rgba(38, 61, 92, 0.14);
+      z-index: 4;
+    }
+    .envelope-front {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 128px;
+      -webkit-transform-origin: top center;
+      transform-origin: top center;
+      -webkit-transform: rotateX(0deg);
+      transform: rotateX(0deg);
+      -webkit-transition: -webkit-transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 5;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+    .envelope-wrapper.opened .envelope-flap {
+      -webkit-transform: rotateX(180deg);
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+    .envelope-seal {
+      position: absolute;
+      top: 98px;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .envelope-wrapper.opened .envelope-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.6);
+      pointer-events: none;
+    }
+
+    /* Gentle Cat Breathing / Sway (Screen 05) */
+    @keyframes catFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+    .cat-float {
+      animation: catFloat 3.6s ease-in-out infinite;
+    }
+
+    /* Gentle Heartbeat */
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    .heart-pulse {
+      animation: gentlePulse 2.4s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar for Playlist */
+    .playlist-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .playlist-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .playlist-scroll::-webkit-scrollbar-thumb {
+      background: #CBD9EE;
+      border-radius: 99px;
+    }
+
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-bgMain text-textMain selection:bg-pastelBlue/40 selection:text-deepBlue">
+
+  <!-- Background Soft Ambient Shapes & Particles -->
+  <div id="ambient-bg" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <div class="ambient-blob absolute -top-28 -left-28 w-80 h-80 sm:w-[460px] sm:h-[460px] rounded-full opacity-75" style="background: radial-gradient(circle, rgba(255,126,179,0.42) 0%, rgba(255,126,179,0) 70%); --blob-dur: 15s;"></div>
+    <div class="ambient-blob absolute top-1/3 -right-32 w-72 h-72 sm:w-[420px] sm:h-[420px] rounded-full opacity-75" style="background: radial-gradient(circle, rgba(167,139,250,0.40) 0%, rgba(167,139,250,0) 70%); --blob-dur: 18s; --blob-delay: -4s;"></div>
+    <div class="ambient-blob absolute -bottom-28 left-1/4 w-80 h-80 sm:w-[440px] sm:h-[440px] rounded-full opacity-75" style="background: radial-gradient(circle, rgba(96,165,250,0.38) 0%, rgba(96,165,250,0) 70%); --blob-dur: 16s; --blob-delay: -8s;"></div>
+    <div class="ambient-blob absolute top-2/3 -left-16 w-64 h-64 sm:w-[340px] sm:h-[340px] rounded-full opacity-70" style="background: radial-gradient(circle, rgba(255,184,77,0.32) 0%, rgba(255,184,77,0) 70%); --blob-dur: 20s; --blob-delay: -6s;"></div>
+    <div id="floating-particles-layer" class="absolute inset-0"></div>
+  </div>
+
+  <!-- Confetti Canvas (Screen 05 -> 06) -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50" aria-hidden="true"></canvas>
+
+  <!-- Persistent Subtle Top Navigation & Progress Indicator -->
+  <header id="top-nav" class="fixed top-0 left-0 right-0 z-40 safe-top px-4 sm:px-8 transition-opacity duration-500">
+    <div class="max-w-5xl mx-auto flex items-center justify-between h-12">
+      <!-- Back Button -->
+      <button id="btn-back" type="button" aria-label="Quay lại màn hình trước"
+        class="min-w-[44px] min-h-[44px] px-3 rounded-full flex items-center gap-1.5 text-sm font-medium text-textSub hover:text-deepBlue hover:bg-white/80 transition-colors opacity-0 pointer-events-none">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+        <span class="hidden sm:inline">Quay lại</span>
+      </button>
+
+      <!-- Step Dots Progress -->
+      <div class="flex items-center gap-2" id="progress-dots" role="navigation" aria-label="Tiến trình hành trình">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Step Label -->
+      <div class="min-w-[44px] text-right text-xs font-medium tracking-wider text-textSub tabular-nums" id="step-indicator">
+        01 / 06
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APPLICATION CONTAINER -->
+  <main class="relative z-10 w-full">
+
+    <!-- =========================================================
+         MÀN HÌNH 01 — LỜI CHÀO SINH NHẬT
+    ========================================================== -->
+    <section id="screen-1" class="screen active visible items-center justify-center px-6 py-24 text-center safe-bottom">
+      <div class="max-w-2xl mx-auto flex flex-col items-center">
+        <!-- Small Decorative Badge -->
+        <div class="stagger-item inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-pastelBlue/50 text-xs font-medium tracking-widest uppercase text-midBlue mb-8" style="--d: 0.05s">
+          <span class="w-1.5 h-1.5 rounded-full bg-accentPink"></span>
+          <span>Một ngày thật đặc biệt</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-pastelBlue"></span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="stagger-item font-serif text-4xl sm:text-5xl md:text-6xl font-semibold vibrant-text tracking-tight leading-tight mb-4" style="--d: 0.15s">
+          Chúc mừng sinh nhật!
+        </h1>
+
+        <!-- Recipient Name -->
+        <p class="stagger-item font-serif italic text-2xl sm:text-3xl md:text-4xl text-midBlue mb-6" style="--d: 0.25s" id="hero-recipient">
+          Vũ Đình Tùng 💙
+        </p>
+
+        <!-- Decorative Thin Divider -->
+        <div class="stagger-item w-16 h-[1.5px] bg-gradient-to-r from-transparent via-pastelBlue to-transparent mb-6" style="--d: 0.32s"></div>
+
+        <!-- Lead Copy -->
+        <p class="stagger-item text-base sm:text-lg text-textMain/85 font-light leading-relaxed max-w-md mb-10" style="--d: 0.4s" id="hero-subtitle">
+          Nhân một ngày đặc biệt, có một món quà nhỏ dành riêng cho bạn...
+        </p>
+
+        <!-- Start Button -->
+        <button id="btn-start" type="button"
+          class="stagger-item btn-vibrant group min-h-[48px] px-8 py-3.5 rounded-full font-medium text-sm sm:text-base tracking-wide inline-flex items-center gap-2.5"
+          style="--d: 0.5s">
+          <span>Bắt đầu hành trình</span>
+          <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÀN HÌNH 02 — NHỮNG GIAI ĐIỆU DÀNH RIÊNG CHO BẠN
+    ========================================================== -->
+    <section id="screen-2" class="screen items-center justify-center px-5 sm:px-8 pt-24 pb-16 safe-bottom">
+      <div class="max-w-5xl w-full mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-10 sm:mb-12">
+          <p class="stagger-item font-hand text-2xl text-midBlue mb-1" style="--d: 0.05s">Góc âm nhạc nhỏ</p>
+          <h2 class="stagger-item font-serif text-3xl sm:text-4xl font-semibold text-deepBlue mb-3" style="--d: 0.12s">
+            Những giai điệu dành riêng cho bạn
+          </h2>
+          <p class="stagger-item text-sm sm:text-base text-textSub leading-relaxed" style="--d: 0.2s">
+            Mỗi bài hát đều mang một màu sắc riêng. Mình đã chọn vài giai điệu mà hy vọng bạn sẽ thích.
+          </p>
+        </div>
+
+        <!-- 6 Abstract Music Cards Grid -->
+        <div id="music-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 mb-10">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Next Button -->
+        <div class="text-center stagger-item" style="--d: 0.6s">
+          <button id="btn-to-player" type="button"
+            class="min-h-[48px] px-7 py-3 rounded-full bg-white border border-pastelBlue text-deepBlue font-medium text-sm sm:text-base inline-flex items-center gap-2 hover:bg-pastelLight transition-colors active:scale-[0.98]">
+            <span>Mở trình phát nhạc</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÀN HÌNH 03 — TRÌNH PHÁT NHẠC
+    ========================================================== -->
+    <section id="screen-3" class="screen items-center justify-center px-5 sm:px-8 pt-24 pb-16 safe-bottom">
+      <div class="max-w-4xl w-full mx-auto">
+        <div class="text-center mb-8">
+          <p class="stagger-item font-hand text-2xl text-midBlue mb-1" style="--d: 0.05s">Playlist sinh nhật</p>
+          <h2 class="stagger-item font-serif text-3xl sm:text-4xl font-semibold text-deepBlue" style="--d: 0.12s">
+            Một bài hát dành cho bạn
+          </h2>
+        </div>
+
+        <!-- Player Card -->
+        <div class="stagger-item bg-white rounded-3xl border border-pastelBlue/40 p-5 sm:p-8 shadow-[0_20px_50px_-24px_rgba(38,61,92,0.12)] grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center" style="--d: 0.2s">
+          
+          <!-- Left: Artwork + Main Controls -->
+          <div class="md:col-span-6 flex flex-col items-center w-full">
+            <!-- YouTube Embed Player (Sắc nét, bo góc mềm mại, 16:9) -->
+            <div id="youtube-player-container" class="relative w-full aspect-video rounded-2xl overflow-hidden mb-3 border border-pastelLight shadow-sm bg-pastelLight">
+              <iframe width="560" height="315" class="w-full h-full border-0" src="https://www.youtube.com/embed/HsMFcQlxwKs?si=7_k_TDG5gUsP8aps" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <!-- Nút chuyển đổi giữa Trình phát YouTube & Thẻ nhạc dự phòng -->
+            <button id="btn-toggle-fallback" type="button"
+              class="mb-4 text-[11px] font-medium text-textSub hover:text-deepBlue underline underline-offset-4 transition-colors">
+              Video báo lỗi? Chuyển sang thẻ nghe trực tiếp
+            </button>
+
+            <!-- Track Info -->
+            <div class="text-center w-full mb-5 px-2">
+              <h3 id="player-title" class="font-serif text-xl sm:text-2xl font-semibold text-deepBlue truncate">Hôm Nay Tôi Buồn</h3>
+              <p id="player-artist" class="text-sm text-textSub mt-1 truncate">Phùng Khánh Linh</p>
+              <p id="player-duration-badge" class="inline-block mt-2 text-xs font-medium text-midBlue bg-pastelLight px-3 py-1 rounded-full tabular-nums">Thời lượng: 4:40</p>
+            </div>
+
+            <!-- Controls (Prev / Open YouTube / Next) -->
+            <div class="flex items-center justify-center gap-3 sm:gap-4 w-full">
+              <button id="btn-prev" type="button" aria-label="Bài trước"
+                class="min-w-[44px] min-h-[44px] px-4 rounded-full bg-pastelLight text-deepBlue font-medium text-sm flex items-center justify-center gap-1.5 hover:bg-pastelBlue/40 transition-colors active:scale-95">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+                </svg>
+                <span class="hidden sm:inline">Bài trước</span>
+              </button>
+
+              <a id="btn-open-youtube" href="https://www.youtube.com/watch?v=HsMFcQlxwKs" target="_blank" rel="noopener noreferrer"
+                class="min-h-[44px] px-5 rounded-full bg-deepBlue text-white font-medium text-sm flex items-center justify-center gap-2 shadow-md shadow-deepBlue/15 hover:bg-[#1e314a] transition-all active:scale-95">
+                <span>Mở YouTube</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <button id="btn-next" type="button" aria-label="Bài tiếp theo"
+                class="min-w-[44px] min-h-[44px] px-4 rounded-full bg-pastelLight text-deepBlue font-medium text-sm flex items-center justify-center gap-1.5 hover:bg-pastelBlue/40 transition-colors active:scale-95">
+                <span class="hidden sm:inline">Bài tiếp</span>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Playlist + External Links -->
+          <div class="md:col-span-6 flex flex-col h-full w-full">
+            <div class="flex items-center justify-between mb-3 px-1">
+              <span class="text-xs font-semibold uppercase tracking-widest text-textSub">Danh sách phát (6 bài)</span>
+              <span id="audio-mode-badge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-pastelLight text-midBlue font-medium">YouTube Embed</span>
+            </div>
+
+            <div id="playlist-container" class="playlist-scroll flex-1 max-h-[280px] overflow-y-auto pr-1 space-y-1.5 mb-4">
+              <!-- Rendered by JS -->
+            </div>
+
+            <!-- External Listening Links -->
+            <div class="pt-3 border-t border-pastelLight flex flex-wrap items-center justify-between gap-2 text-xs text-textSub">
+              <span>Nghe bản gốc tại:</span>
+              <div class="flex items-center gap-2">
+                <a id="link-youtube" href="#" target="_blank" rel="noopener noreferrer"
+                  class="min-h-[36px] px-3 py-1.5 rounded-full bg-pastelLight hover:bg-pastelBlue/40 text-deepBlue font-medium inline-flex items-center gap-1.5 transition-colors">
+                  <span>YouTube</span> ↗
+                </a>
+                <a id="link-spotify" href="#" target="_blank" rel="noopener noreferrer"
+                  class="min-h-[36px] px-3 py-1.5 rounded-full bg-pastelLight hover:bg-pastelBlue/40 text-deepBlue font-medium inline-flex items-center gap-1.5 transition-colors">
+                  <span>Spotify</span> ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Note & Next Button -->
+        <div class="mt-6 flex flex-col items-center gap-4 text-center">
+          <p class="text-xs text-textSub max-w-md leading-relaxed">
+            * Nhấn trực tiếp vào video hoặc chọn bất kỳ bài nào trong playlist để thưởng thức giai điệu dành riêng cho bạn.
+          </p>
+          <button id="btn-to-envelope" type="button"
+            class="min-h-[48px] px-8 py-3 rounded-full bg-deepBlue text-white font-medium text-sm sm:text-base inline-flex items-center gap-2 hover:bg-[#1e314a] transition-all active:scale-[0.98]">
+            <span>Tiếp tục hành trình</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÀN HÌNH 04 — BỨC THƯ DÀNH CHO BẠN
+    ========================================================== -->
+    <section id="screen-4" class="screen items-center justify-center px-6 pt-24 pb-16 safe-bottom">
+      <div class="max-w-xl w-full mx-auto text-center flex flex-col items-center">
+        <p class="stagger-item font-hand text-2xl text-midBlue mb-1" style="--d: 0.05s">Một lời nhắn nhỏ</p>
+        <h2 class="stagger-item font-serif text-3xl sm:text-4xl font-semibold text-deepBlue mb-3" style="--d: 0.12s">
+          Có đôi điều muốn gửi đến bạn...
+        </h2>
+        <p class="stagger-item text-sm sm:text-base text-textSub leading-relaxed max-w-md mb-16 sm:mb-20" style="--d: 0.2s">
+          Không phải lúc nào những lời chân thành cũng dễ dàng nói thành lời. Vì vậy, mình đã viết một chút gì đó ở đây.
+        </p>
+
+        <!-- Interactive 3D Envelope -->
+        <div class="envelope-scene w-full mb-10 stagger-item" style="--d: 0.3s">
+          <div id="envelope" class="envelope-wrapper" role="button" tabindex="0" aria-label="Nhấn để mở phong bì thư">
+            <!-- Back -->
+            <div class="envelope-back"></div>
+
+            <!-- Letter Inside -->
+            <div class="envelope-letter">
+              <p class="font-hand text-2xl sm:text-[26px] text-deepBlue leading-snug mb-2" id="envelope-note-text">
+                Chúc Tùng tuổi mới thật bình an, rực rỡ và luôn mỉm cười nhé!
+              </p>
+              <span class="font-hand text-lg text-midBlue">— Gửi bạn với tất cả sự trân trọng ♡</span>
+            </div>
+
+            <!-- Front Pocket Triangles -->
+            <svg class="envelope-front" viewBox="0 0 340 224" preserveAspectRatio="none" aria-hidden="true">
+              <polygon points="0,0 170,122 0,224" fill="#EEF4FC" />
+              <polygon points="340,0 170,122 340,224" fill="#E6EFFB" />
+              <polygon points="0,224 170,108 340,224" fill="#F8FAFF" />
+              <polyline points="0,224 170,108 340,224" fill="none" stroke="#DDE7F5" stroke-width="1.2" />
+            </svg>
+
+            <!-- Top Flap -->
+            <svg class="envelope-flap" viewBox="0 0 340 128" preserveAspectRatio="none" aria-hidden="true">
+              <polygon points="0,0 340,0 170,124" fill="#E8F0FA" stroke="#D2E1F4" stroke-width="1" />
+            </svg>
+
+            <!-- Heart Seal -->
+            <div class="envelope-seal">
+              <div class="w-12 h-12 rounded-full bg-accentPink border-2 border-white shadow-md flex items-center justify-center text-white heart-pulse">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hint Text -->
+        <p id="envelope-hint" class="text-xs sm:text-sm text-midBlue font-medium mb-6 transition-opacity duration-300">
+          Nhấn vào phong bì để mở thư ↑
+        </p>
+
+        <!-- Continue Button (Appears after opening) -->
+        <button id="btn-to-gift" type="button"
+          class="min-h-[48px] px-8 py-3 rounded-full bg-deepBlue text-white font-medium text-sm sm:text-base inline-flex items-center gap-2 transition-all duration-500 opacity-0 pointer-events-none translate-y-2 hover:bg-[#1e314a] active:scale-[0.98]">
+          <span>Tiếp tục</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÀN HÌNH 05 — MÓN QUÀ BẤT NGỜ
+    ========================================================== -->
+    <section id="screen-5" class="screen items-center justify-center px-6 pt-24 pb-16 safe-bottom text-center">
+      <div class="max-w-lg w-full mx-auto flex flex-col items-center">
+        <p class="stagger-item font-hand text-2xl text-midBlue mb-2" style="--d: 0.05s">Chờ một chút nhé...</p>
+        <h2 class="stagger-item font-serif text-3xl sm:text-4xl font-semibold text-deepBlue leading-snug mb-8" style="--d: 0.15s">
+          Bạn có muốn mở món quà này không?
+        </h2>
+
+        <!-- Cute Pastel Cat SVG Illustration -->
+        <div class="stagger-item mb-6 cat-float" style="--d: 0.25s">
+          <svg class="w-48 h-48 sm:w-56 sm:h-56 mx-auto" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Hình minh họa chú mèo dễ thương cầm hộp quà">
+            <!-- Soft halo -->
+            <circle cx="110" cy="112" r="88" fill="#EEF4FC" />
+            <!-- Tail -->
+            <path d="M160 158 C184 152, 188 122, 174 114" stroke="#89ACDB" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <!-- Body -->
+            <ellipse cx="110" cy="148" rx="48" ry="42" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="3"/>
+            <!-- Left Ear -->
+            <path d="M68 88 L56 46 L94 68 Z" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M69 80 L62 56 L86 70 Z" fill="#F1BFD0" opacity="0.8"/>
+            <!-- Right Ear -->
+            <path d="M152 88 L164 46 L126 68 Z" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M151 80 L158 56 L134 70 Z" fill="#F1BFD0" opacity="0.8"/>
+            <!-- Head -->
+            <ellipse cx="110" cy="96" rx="50" ry="41" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="3"/>
+            <!-- Pastel forehead stripes -->
+            <path d="M100 58 Q103 68 100 72" stroke="#B7D1F2" stroke-width="3" stroke-linecap="round"/>
+            <path d="M110 56 Q110 68 110 73" stroke="#B7D1F2" stroke-width="3" stroke-linecap="round"/>
+            <path d="M120 58 Q117 68 120 72" stroke="#B7D1F2" stroke-width="3" stroke-linecap="round"/>
+            <!-- Eyes -->
+            <circle cx="91" cy="95" r="5.5" fill="#263D5C"/>
+            <circle cx="93" cy="93" r="1.8" fill="#FFFFFF"/>
+            <circle cx="129" cy="95" r="5.5" fill="#263D5C"/>
+            <circle cx="131" cy="93" r="1.8" fill="#FFFFFF"/>
+            <!-- Blush cheeks -->
+            <ellipse cx="78" cy="105" rx="8" ry="4.5" fill="#F1BFD0" opacity="0.65"/>
+            <ellipse cx="142" cy="105" rx="8" ry="4.5" fill="#F1BFD0" opacity="0.65"/>
+            <!-- Nose & smile -->
+            <path d="M106 102 Q110 105 114 102 Q110 107 106 102 Z" fill="#F1BFD0"/>
+            <path d="M102 108 Q106 113 110 108 Q114 113 118 108" stroke="#263D5C" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <!-- Whiskers -->
+            <line x1="66" y1="99" x2="50" y2="96" stroke="#89ACDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="66" y1="106" x2="51" y2="108" stroke="#89ACDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="154" y1="99" x2="170" y2="96" stroke="#89ACDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="154" y1="106" x2="169" y2="108" stroke="#89ACDB" stroke-width="2" stroke-linecap="round"/>
+            <!-- Gift Box held in front -->
+            <rect x="82" y="142" width="56" height="44" rx="8" fill="#B7D1F2" stroke="#89ACDB" stroke-width="2.5"/>
+            <rect x="78" y="136" width="64" height="14" rx="5" fill="#DCE8F8" stroke="#89ACDB" stroke-width="2.5"/>
+            <rect x="106" y="136" width="8" height="50" fill="#F1BFD0"/>
+            <!-- Bow -->
+            <path d="M110 136 C96 122, 88 134, 106 136 Z" fill="#F1BFD0"/>
+            <path d="M110 136 C124 122, 132 134, 114 136 Z" fill="#F1BFD0"/>
+            <!-- Cute Paws -->
+            <ellipse cx="82" cy="156" rx="9" ry="7" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="2.5"/>
+            <ellipse cx="138" cy="156" rx="9" ry="7" fill="#FFFFFF" stroke="#B7D1F2" stroke-width="2.5"/>
+          </svg>
+        </div>
+
+        <!-- Tease message area -->
+        <p id="tease-message" class="min-h-[28px] text-sm sm:text-base font-medium text-midBlue mb-6 transition-all duration-300"></p>
+
+        <!-- Choice Buttons -->
+        <div class="stagger-item flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full max-w-sm" style="--d: 0.35s">
+          <button id="btn-yes-gift" type="button"
+            class="w-full sm:w-auto min-h-[48px] px-7 py-3 rounded-full bg-deepBlue text-white font-medium text-sm sm:text-base shadow-md shadow-deepBlue/15 hover:bg-[#1e314a] transition-all active:scale-95">
+            Tất nhiên rồi! ♡
+          </button>
+          <button id="btn-no-gift" type="button"
+            class="w-full sm:w-auto min-h-[48px] px-7 py-3 rounded-full bg-white border border-pastelBlue text-textMain font-medium text-sm sm:text-base hover:bg-pastelLight transition-all active:scale-95">
+            Không đâu :v
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÀN HÌNH 06 — LỜI CHÚC CUỐI CÙNG
+    ========================================================== -->
+    <section id="screen-6" class="screen items-center justify-center px-5 sm:px-8 pt-24 pb-20 safe-bottom">
+      <div class="max-w-2xl w-full mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-8 sm:mb-10">
+          <h2 class="stagger-item font-serif text-3xl sm:text-4xl md:text-[42px] font-semibold text-deepBlue leading-tight mb-4" style="--d: 0.08s" id="final-title">
+            Chúc mừng sinh nhật, Vũ Đình Tùng! 💙
+          </h2>
+          <!-- 3 Gentle Floating Hearts -->
+          <div class="stagger-item flex items-center justify-center gap-3 text-accentPink" style="--d: 0.2s" aria-hidden="true">
+            <span class="text-lg float-particle" style="--dur: 3.2s; --delay: 0s;">♡</span>
+            <span class="text-2xl float-particle text-midBlue" style="--dur: 3.8s; --delay: 0.4s;">♥</span>
+            <span class="text-lg float-particle" style="--dur: 3.4s; --delay: 0.8s;">♡</span>
+          </div>
+        </div>
+
+        <!-- Letter Card -->
+        <article class="stagger-item bg-white rounded-3xl border border-pastelBlue/45 p-7 sm:p-11 shadow-[0_24px_60px_-28px_rgba(38,61,92,0.14)]" style="--d: 0.25s">
+          <div id="final-letter-content" class="space-y-4 sm:space-y-5 text-[15px] sm:text-base text-textMain leading-[1.85] font-light">
+            <!-- Rendered paragraph-by-paragraph from CONFIG by JS -->
+          </div>
+
+          <!-- Big Subtle Heart at the Bottom of the Letter -->
+          <div class="mt-8 pt-6 border-t border-pastelLight flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full bg-pastelLight flex items-center justify-center text-accentPink heart-pulse mb-2">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </div>
+            <span class="font-hand text-xl text-midBlue">Happy Birthday</span>
+          </div>
+        </article>
+
+        <!-- Replay Button -->
+        <div class="mt-9 text-center stagger-item" style="--d: 0.55s">
+          <button id="btn-replay" type="button"
+            class="min-h-[46px] px-7 py-2.5 rounded-full bg-white border border-pastelBlue text-deepBlue text-sm font-medium hover:bg-pastelLight transition-colors active:scale-95 inline-flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+            </svg>
+            <span>Xem lại từ đầu</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    /**
+     * =========================================================
+     *  CONFIG — KHU VỰC CẤU HÌNH TẬP TRUNG (DỄ DÀNG CHỈNH SỬA)
+     * =========================================================
+     */
+    const CONFIG = {
+      recipientName: "Vũ Đình Tùng 💙",
+      heroSubtitle: "Nhân một ngày đặc biệt, có một món quà nhỏ dành riêng cho bạn...",
+      envelopeNote: "Chúc Tùng tuổi mới thật bình an, rực rỡ và luôn mỉm cười nhé!",
+      finalTitle: "Chúc mừng sinh nhật, Vũ Đình Tùng! 💙",
+      colors: {
+        bgMain: "#F8FAFF",
+        pastelLight: "#EEF4FC",
+        pastelBlue: "#B7D1F2",
+        midBlue: "#89ACDB",
+        deepBlue: "#263D5C",
+        textMain: "#34445B",
+        textSub: "#8794A8",
+        accentPink: "#F1BFD0",
+        white: "#FFFFFF"
+      },
+      playlist: [
+        {
+          id: 1,
+          title: "Hôm Nay Tôi Buồn",
+          artist: "Phùng Khánh Linh",
+          duration: "4:40",
+          youtubeId: "HsMFcQlxwKs",
+          embedUrl: "https://www.youtube.com/embed/HsMFcQlxwKs?si=7_k_TDG5gUsP8aps",
+          mood: "Dịu dàng & sâu lắng",
+          palette: ["#DCE8F8", "#89ACDB", "#F1BFD0"],
+          youtube: "https://www.youtube.com/watch?v=HsMFcQlxwKs",
+          spotify: "https://open.spotify.com/search/H%C3%B4m%20Nay%20T%C3%B4i%20Bu%E1%BB%93n%20Ph%C3%B9ng%20Kh%C3%A1nh%20Linh"
+        },
+        {
+          id: 2,
+          title: "Thằng Điên",
+          artist: "JustaTee, Phương Ly",
+          duration: "4:47",
+          youtubeId: "HXkh7EOqcQ4",
+          embedUrl: "https://www.youtube.com/embed/HXkh7EOqcQ4?si=LXuDFJJ5cAC3leqh",
+          mood: "Ngọt ngào & bay bổng",
+          palette: ["#EEF4FC", "#B7D1F2", "#263D5C"],
+          youtube: "https://www.youtube.com/watch?v=HXkh7EOqcQ4",
+          spotify: "https://open.spotify.com/search/Th%E1%BA%B1ng%20%C4%90i%C3%AAn%20JustaTee"
+        },
+        {
+          id: 3,
+          title: "Để Dành Khi Thức Giấc",
+          artist: "SIVAN",
+          duration: "3:35",
+          youtubeId: "S6x-p6Vfyew",
+          embedUrl: "https://www.youtube.com/embed/S6x-p6Vfyew?si=_qULZKOayTYL6Yxe",
+          mood: "Nhẹ nhàng & bình yên",
+          palette: ["#F4EFF6", "#B7D1F2", "#F1BFD0"],
+          youtube: "https://www.youtube.com/watch?v=S6x-p6Vfyew",
+          spotify: "https://open.spotify.com/search/%C4%90%E1%BB%83%20D%C3%A0nh%20Khi%20Th%E1%BB%A9c%20Gi%E1%BA%A5c%20SIVAN"
+        },
+        {
+          id: 4,
+          title: "Cần Gì Hơn",
+          artist: "Tiên Tiên, JustaTee",
+          duration: "3:53",
+          youtubeId: "IyvgDtkHaYo",
+          embedUrl: "https://www.youtube.com/embed/IyvgDtkHaYo?si=ABFsnVql89URgqO0",
+          mood: "Ấm áp & tích cực",
+          palette: ["#E6F0FA", "#89ACDB", "#A7C7E7"],
+          youtube: "https://www.youtube.com/watch?v=IyvgDtkHaYo",
+          spotify: "https://open.spotify.com/search/C%E1%BA%A7n%20G%C3%AC%20H%C6%A1n%20Ti%C3%AAn%20Ti%C3%AAn"
+        },
+        {
+          id: 5,
+          title: "Mặt Trời Của Em",
+          artist: "Phương Ly, JustaTee",
+          duration: "5:04",
+          youtubeId: "t0WFOnwp3MM",
+          embedUrl: "https://www.youtube.com/embed/t0WFOnwp3MM?si=CngBF9_pBrZ3XV83",
+          mood: "Tươi sáng & rạng rỡ",
+          palette: ["#FDF1F4", "#B7D1F2", "#89ACDB"],
+          youtube: "https://www.youtube.com/watch?v=t0WFOnwp3MM",
+          spotify: "https://open.spotify.com/search/M%E1%BA%B7t%20Tr%E1%BB%9Di%20C%E1%BB%A7a%20Em%20Ph%C6%B0%C6%A1ng%20Ly"
+        },
+        {
+          id: 6,
+          title: "Vì Anh Đâu Có Biết",
+          artist: "Madihu, Vũ.",
+          duration: "4:21",
+          youtubeId: "02ODKglDVQs",
+          embedUrl: "https://www.youtube.com/embed/02ODKglDVQs?si=WdiuD_7hqGZK9hwc",
+          mood: "Trầm lắng & chân thành",
+          palette: ["#E8EEF7", "#6D8EB8", "#D9E4F5"],
+          youtube: "https://www.youtube.com/watch?v=02ODKglDVQs",
+          spotify: "https://open.spotify.com/search/V%C3%AC%20Anh%20%C4%90%C3%A2u%20C%C3%B3%20Bi%E1%BA%BFt%20Madihu"
+        }
+      ],
+      teaseMessages: [
+        "Ơ kìa, chuẩn bị kỹ thế mà không mở à? :<",
+        "Thử lại đi, bên trong có điều bất ngờ đấy!",
+        "Năn nỉ luôn đó, bấm nút kia đi mà..."
+      ],
+      finalLetter: [
+        "Chúc mừng sinh nhật Tùng!",
+        "Vậy là bạn lại bước sang một tuổi mới rồi. Mong rằng tuổi mới sẽ mang đến cho bạn thật nhiều niềm vui, những trải nghiệm đáng nhớ và cả những cơ hội tuyệt vời.",
+        "Chúc bạn luôn giữ được sự nhiệt huyết, tinh thần lạc quan và bản thân mình trên hành trình phía trước. Mong rằng dù có gặp những khó khăn nào, bạn vẫn đủ kiên trì để bước tiếp và đủ can đảm để thử những điều mới mẻ.",
+        "Hy vọng những dự định mà bạn đang ấp ủ sẽ dần trở thành hiện thực. Mong mỗi ngày trôi qua đều có ít nhất một điều khiến bạn cảm thấy vui vẻ và mỉm cười.",
+        "Cảm ơn vì đã xuất hiện và tạo nên những khoảnh khắc đáng nhớ.",
+        "Chúc Tùng có một ngày sinh nhật thật trọn vẹn, một tuổi mới thật rực rỡ và thật nhiều điều tốt đẹp đang chờ phía trước!",
+        "Chúc mừng sinh nhật! 💗"
+      ]
+    };
+
+    /**
+     * =========================================================
+     *  APPLICATION STATE
+     * =========================================================
+     */
+    const state = {
+      currentScreen: 1,
+      totalScreens: 6,
+      isTransitioning: false,
+      trackIndex: 0,
+      hasInteractedPlayer: false,
+      useFallbackCard: window.location.protocol === "file:",
+      teaseCount: 0,
+      envelopeOpened: false
+    };
+
+    /**
+     * =========================================================
+     *  HELPERS: ARTWORK SVG GENERATOR & TIME FORMAT
+     * =========================================================
+     */
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${m}:${r < 10 ? "0" : ""}${r}`;
+    }
+
+    function createArtworkSVG(track, idx) {
+      const [c1, c2, c3] = track.palette;
+      const patternId = `grad-${track.id}-${idx}`;
+      return `
+        <svg viewBox="0 0 240 240" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="${patternId}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${c1}" />
+              <stop offset="65%" stop-color="${c2}" stop-opacity="0.65" />
+              <stop offset="100%" stop-color="${c3}" stop-opacity="0.55" />
+            </linearGradient>
+          </defs>
+          <rect width="240" height="240" fill="url(#${patternId})" />
+          ${idx % 3 === 0 ? `
+            <circle cx="168" cy="72" r="54" fill="#FFFFFF" opacity="0.32" />
+            <circle cx="76" cy="172" r="68" fill="${c2}" opacity="0.22" />
+            <path d="M0 156 Q60 120 120 156 T240 156 L240 240 L0 240 Z" fill="#FFFFFF" opacity="0.25" />
+          ` : idx % 3 === 1 ? `
+            <circle cx="120" cy="120" r="76" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.45" />
+            <circle cx="120" cy="120" r="52" fill="#FFFFFF" opacity="0.28" />
+            <path d="M24 185 Q90 125 140 165 T225 110" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.55" stroke-linecap="round" />
+          ` : `
+            <rect x="38" y="38" width="164" height="164" rx="82" fill="#FFFFFF" opacity="0.22" />
+            <path d="M0 130 C70 90 150 180 240 120 L240 240 L0 240 Z" fill="#FFFFFF" opacity="0.28" />
+            <circle cx="176" cy="64" r="18" fill="#FFFFFF" opacity="0.5" />
+          `}
+          <!-- Subtle Music Note -->
+          <g transform="translate(106, 98)" opacity="0.82">
+            <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z" fill="#263D5C" transform="scale(1.4)"/>
+          </g>
+        </svg>
+      `;
+    }
+
+    /**
+     * =========================================================
+     *  FLOATING BACKGROUND PARTICLES
+     * =========================================================
+     */
+    function initParticles() {
+      const layer = document.getElementById("floating-particles-layer");
+      const items = [
+        { top: "14%", left: "10%", char: "♡", size: "16px", color: "#F1BFD0", dur: "6.5s", delay: "0s" },
+        { top: "24%", left: "86%", char: "✦", size: "12px", color: "#B7D1F2", dur: "8s", delay: "0.7s" },
+        { top: "62%", left: "8%", char: "✦", size: "11px", color: "#89ACDB", dur: "7.2s", delay: "1.2s" },
+        { top: "76%", left: "90%", char: "♡", size: "14px", color: "#F1BFD0", dur: "6.8s", delay: "0.4s" },
+        { top: "42%", left: "92%", char: "•", size: "18px", color: "#B7D1F2", dur: "9s", delay: "1.5s" },
+        { top: "82%", left: "18%", char: "♪", size: "15px", color: "#89ACDB", dur: "7.8s", delay: "0.9s" }
+      ];
+      layer.innerHTML = items.map(it => `
+        <span class="float-particle absolute select-none"
+          style="top:${it.top}; left:${it.left}; font-size:${it.size}; color:${it.color}; --dur:${it.dur}; --delay:${it.delay};">
+          ${it.char}
+        </span>
+      `).join("");
+    }
+
+    /**
+     * =========================================================
+     *  WEB AUDIO API AMBIENT SYNTH (Offline-safe real playback)
+     * =========================================================
+     */
+    const AmbientEngine = {
+      ctx: null,
+      masterGain: null,
+      chordInterval: null,
+      chordStep: 0,
+
+      ensureContext() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return false;
+          this.ctx = new AudioCtx();
+          this.masterGain = this.ctx.createGain();
+          this.masterGain.gain.value = state.isMuted ? 0 : state.volume * 0.22;
+          this.masterGain.connect(this.ctx.destination);
+        }
+        if (this.ctx.state === "suspended") {
+          this.ctx.resume();
+        }
+        return true;
+      },
+
+      setVolume(val) {
+        if (this.masterGain && this.ctx) {
+          this.masterGain.gain.setTargetAtTime(val * 0.22, this.ctx.currentTime, 0.08);
+        }
+      },
+
+      playChord(freqs) {
+        if (!this.ctx || !this.masterGain) return;
+        const now = this.ctx.currentTime;
+        freqs.forEach((f, i) => {
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = i === 0 ? "sine" : "triangle";
+          osc.frequency.setValueAtTime(f, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.linearRampToValueAtTime(0.18 / freqs.length, now + 0.55);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
+
+          osc.connect(gain);
+          gain.connect(this.masterGain);
+          osc.start(now);
+          osc.stop(now + 3.5);
+        });
+      },
+
+      start(track) {
+        if (!this.ensureContext()) return;
+        this.stop();
+        this.chordStep = 0;
+        const chords = track.chords;
+        this.playChord(chords[0]);
+        this.chordStep = 1;
+        this.chordInterval = setInterval(() => {
+          this.playChord(chords[this.chordStep % chords.length]);
+          this.chordStep++;
+        }, 3200);
+      },
+
+      stop() {
+        if (this.chordInterval) {
+          clearInterval(this.chordInterval);
+          this.chordInterval = null;
+        }
+      }
+    };
+
+    /**
+     * =========================================================
+     *  NAVIGATION & PROGRESS BAR
+     * =========================================================
+     */
+    function renderProgressDots() {
+      const container = document.getElementById("progress-dots");
+      container.innerHTML = Array.from({ length: state.totalScreens }, (_, i) => {
+        const step = i + 1;
+        const active = step === state.currentScreen;
+        const passed = step < state.currentScreen;
+        return `
+          <span class="block rounded-full transition-all duration-300 ${
+            active ? "w-6 h-1.5 bg-deepBlue" : passed ? "w-2 h-1.5 bg-midBlue" : "w-1.5 h-1.5 bg-pastelBlue"
+          }"></span>
+        `;
+      }).join("");
+
+      const indicator = document.getElementById("step-indicator");
+      indicator.textContent = `0${state.currentScreen} / 0${state.totalScreens}`;
+
+      const btnBack = document.getElementById("btn-back");
+      if (state.currentScreen > 1) {
+        btnBack.classList.remove("opacity-0", "pointer-events-none");
+      } else {
+        btnBack.classList.add("opacity-0", "pointer-events-none");
+      }
+    }
+
+    function goToScreen(num) {
+      if (state.isTransitioning || num < 1 || num > state.totalScreens || num === state.currentScreen) return;
+      state.isTransitioning = true;
+
+      const currentEl = document.getElementById(`screen-${state.currentScreen}`);
+      const nextEl = document.getElementById(`screen-${num}`);
+
+      currentEl.classList.remove("visible");
+
+      setTimeout(() => {
+        currentEl.classList.remove("active");
+        state.currentScreen = num;
+        renderProgressDots();
+        window.scrollTo({ top: 0, behavior: "instant" });
+
+        nextEl.classList.add("active");
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            nextEl.classList.add("visible");
+            state.isTransitioning = false;
+          });
+        });
+      }, 380);
+    }
+
+    /**
+     * =========================================================
+     *  RENDER SCREEN 02: MUSIC GALLERY
+     * =========================================================
+     */
+    function renderMusicGallery() {
+      const grid = document.getElementById("music-gallery-grid");
+      grid.innerHTML = CONFIG.playlist.map((track, idx) => `
+        <button type="button" data-track-index="${idx}"
+          class="gallery-card stagger-item group text-left bg-white rounded-2xl border border-pastelBlue/40 p-4 flex items-center gap-4 hover:border-midBlue hover:shadow-[0_12px_30px_-14px_rgba(38,61,92,0.14)] transition-all duration-300 active:scale-[0.98]"
+          style="--d: ${0.18 + idx * 0.07}s">
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden flex-shrink-0 border border-pastelLight">
+            ${createArtworkSVG(track, idx)}
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-[11px] font-medium uppercase tracking-wider text-midBlue mb-0.5">${track.mood}</p>
+            <h3 class="font-serif text-base sm:text-lg font-semibold text-deepBlue truncate group-hover:text-midBlue transition-colors">${track.title}</h3>
+            <p class="text-xs sm:text-sm text-textSub truncate mt-0.5">${track.artist}</p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-pastelLight text-deepBlue flex items-center justify-center flex-shrink-0 group-hover:bg-deepBlue group-hover:text-white transition-colors">
+            <svg class="w-4 h-4 translate-x-[1px]" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </span>
+        </button>
+      `).join("");
+
+      grid.querySelectorAll(".gallery-card").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.trackIndex, 10);
+          selectTrack(idx, true);
+          goToScreen(3);
+        });
+      });
+    }
+
+    /**
+     * =========================================================
+     *  RENDER & CONTROL SCREEN 03: YOUTUBE EMBED PLAYER
+     * =========================================================
+     */
+    function renderPlaylist() {
+      const container = document.getElementById("playlist-container");
+      container.innerHTML = CONFIG.playlist.map((track, idx) => {
+        const isActive = idx === state.trackIndex;
+        return `
+          <button type="button" data-idx="${idx}"
+            class="playlist-item w-full min-h-[52px] px-3.5 py-2.5 rounded-xl flex items-center gap-3 text-left transition-colors ${
+              isActive ? "bg-pastelLight text-deepBlue border border-pastelBlue/50" : "hover:bg-bgMain border border-transparent text-textMain"
+            }">
+            <span class="w-5 text-xs font-medium tabular-nums ${isActive ? "text-deepBlue" : "text-textSub"}">0${idx + 1}</span>
+            <div class="min-w-0 flex-1">
+              <p class="text-sm font-semibold truncate ${isActive ? "text-deepBlue" : "text-textMain"}">${track.title}</p>
+              <p class="text-xs text-textSub truncate">${track.artist}</p>
+            </div>
+            <span class="text-xs text-textSub tabular-nums">${track.duration}</span>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".playlist-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.idx, 10);
+          selectTrack(idx, true);
+        });
+      });
+    }
+
+    function updatePlayerUI(autoplay = false) {
+      const track = CONFIG.playlist[state.trackIndex];
+      const container = document.getElementById("youtube-player-container");
+      const badge = document.getElementById("audio-mode-badge");
+      const toggleBtn = document.getElementById("btn-toggle-fallback");
+
+      if (container) {
+        if (state.useFallbackCard) {
+          // Hiển thị thẻ nhạc pastel thay cho iframe bị chặn
+          container.innerHTML = `
+            <div class="relative w-full h-full flex items-center justify-center overflow-hidden">
+              <div class="absolute inset-0 scale-105 opacity-95">
+                ${createArtworkSVG(track, state.trackIndex)}
+              </div>
+              <div class="relative z-10 flex flex-col items-center text-center px-5 py-4 rounded-2xl bg-white/85 backdrop-blur-sm border border-white/70 shadow-sm max-w-[85%]">
+                <p class="text-[11px] font-semibold uppercase tracking-widest text-midBlue mb-1">${track.mood}</p>
+                <p class="font-serif text-base sm:text-lg font-semibold text-deepBlue line-clamp-1 mb-3">${track.title}</p>
+                <a href="${track.youtube}" target="_blank" rel="noopener noreferrer"
+                  class="min-h-[40px] px-5 py-2 rounded-full bg-deepBlue text-white text-xs sm:text-sm font-medium inline-flex items-center gap-1.5 shadow-md shadow-deepBlue/15 hover:bg-[#1e314a] transition-all active:scale-95">
+                  <span>Nghe trên YouTube</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          `;
+          if (badge) badge.textContent = "Thẻ nhạc dự phòng";
+          if (toggleBtn) toggleBtn.textContent = "Thử mở lại trình phát YouTube nhúng";
+        } else {
+          const sep = track.embedUrl.includes("?") ? "&" : "?";
+          const safeEmbedUrl = track.embedUrl.replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/");
+          const newSrc = `${safeEmbedUrl}${autoplay ? sep + "autoplay=1" : ""}`;
+          container.innerHTML = `<iframe width="560" height="315" class="w-full h-full border-0" src="${newSrc}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+          if (badge) badge.textContent = "YouTube Embed";
+          if (toggleBtn) toggleBtn.textContent = "Video báo lỗi? Chuyển sang thẻ nghe trực tiếp";
+        }
+      }
+
+      document.getElementById("player-title").textContent = track.title;
+      document.getElementById("player-artist").textContent = track.artist;
+      document.getElementById("player-duration-badge").textContent = `Thời lượng: ${track.duration}`;
+      document.getElementById("btn-open-youtube").href = track.youtube;
+      document.getElementById("link-youtube").href = track.youtube;
+      document.getElementById("link-spotify").href = track.spotify;
+
+      renderPlaylist();
+    }
+
+    function selectTrack(idx, autoplay) {
+      state.trackIndex = idx;
+      if (autoplay) state.hasInteractedPlayer = true;
+      updatePlayerUI(autoplay);
+    }
+
+    /**
+     * =========================================================
+     *  CONFETTI BURST (Screen 05 -> 06)
+     * =========================================================
+     */
+    function launchConfetti() {
+      const canvas = document.getElementById("confetti-canvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const colors = ["#B7D1F2", "#89ACDB", "#F1BFD0", "#263D5C", "#EEF4FC"];
+      const pieces = Array.from({ length: 85 }, () => ({
+        x: canvas.width / 2 + (Math.random() - 0.5) * 140,
+        y: canvas.height / 2 + (Math.random() - 0.5) * 60,
+        vx: (Math.random() - 0.5) * 10,
+        vy: -Math.random() * 11 - 4,
+        size: Math.random() * 8 + 4,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.25,
+        shape: Math.random() > 0.35 ? "rect" : "circle",
+        alpha: 1
+      }));
+
+      let frame = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let alive = false;
+        pieces.forEach(p => {
+          p.vy += 0.26;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vRot;
+          if (frame > 45) p.alpha -= 0.018;
+          if (p.alpha > 0 && p.y < canvas.height + 40) {
+            alive = true;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.alpha);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.color;
+            if (p.shape === "rect") {
+              ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+            } else {
+              ctx.beginPath();
+              ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+        });
+        frame++;
+        if (alive && frame < 140) {
+          requestAnimationFrame(draw);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+
+    /**
+     * =========================================================
+     *  INIT & EVENT BINDINGS
+     * =========================================================
+     */
+    function init() {
+      // Apply CONFIG text
+      document.getElementById("hero-recipient").textContent = CONFIG.recipientName;
+      document.getElementById("hero-subtitle").textContent = CONFIG.heroSubtitle;
+      document.getElementById("envelope-note-text").textContent = CONFIG.envelopeNote;
+      document.getElementById("final-title").textContent = CONFIG.finalTitle;
+
+      // Render final letter paragraphs
+      const letterContainer = document.getElementById("final-letter-content");
+      letterContainer.innerHTML = CONFIG.finalLetter.map((para, i) => `
+        <p class="${i === 0 ? "font-serif text-lg sm:text-xl font-semibold text-deepBlue" : i === CONFIG.finalLetter.length - 1 ? "font-serif text-lg font-medium text-midBlue pt-2" : ""}">
+          ${para}
+        </p>
+      `).join("");
+
+      initParticles();
+      renderProgressDots();
+      renderMusicGallery();
+      updatePlayerUI(false);
+
+      // Navigation events
+      document.getElementById("btn-back").addEventListener("click", () => {
+        if (state.currentScreen > 1) goToScreen(state.currentScreen - 1);
+      });
+      document.getElementById("btn-start").addEventListener("click", () => goToScreen(2));
+      document.getElementById("btn-to-player").addEventListener("click", () => goToScreen(3));
+      document.getElementById("btn-to-envelope").addEventListener("click", () => goToScreen(4));
+      document.getElementById("btn-to-gift").addEventListener("click", () => goToScreen(5));
+      document.getElementById("btn-replay").addEventListener("click", () => {
+        state.envelopeOpened = false;
+        document.getElementById("envelope").classList.remove("opened");
+        document.getElementById("envelope-hint").style.opacity = "1";
+        document.getElementById("btn-to-gift").classList.add("opacity-0", "pointer-events-none", "translate-y-2");
+        document.getElementById("tease-message").textContent = "";
+        state.teaseCount = 0;
+        goToScreen(1);
+      });
+
+      // Music Player events
+      document.getElementById("btn-toggle-fallback").addEventListener("click", () => {
+        state.useFallbackCard = !state.useFallbackCard;
+        updatePlayerUI(false);
+      });
+      document.getElementById("btn-prev").addEventListener("click", () => {
+        const nextIdx = (state.trackIndex - 1 + CONFIG.playlist.length) % CONFIG.playlist.length;
+        selectTrack(nextIdx, true);
+      });
+      document.getElementById("btn-next").addEventListener("click", () => {
+        const nextIdx = (state.trackIndex + 1) % CONFIG.playlist.length;
+        selectTrack(nextIdx, true);
+      });
+
+      // Screen 04 Envelope interaction
+      const envelope = document.getElementById("envelope");
+      const openEnvelope = () => {
+        if (state.envelopeOpened) return;
+        state.envelopeOpened = true;
+        envelope.classList.add("opened");
+        document.getElementById("envelope-hint").style.opacity = "0";
+        setTimeout(() => {
+          const btn = document.getElementById("btn-to-gift");
+          btn.classList.remove("opacity-0", "pointer-events-none", "translate-y-2");
+        }, 700);
+      };
+      envelope.addEventListener("click", openEnvelope);
+      envelope.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openEnvelope();
+        }
+      });
+
+      // Screen 05 Gift interaction
+      document.getElementById("btn-no-gift").addEventListener("click", () => {
+        const msg = CONFIG.teaseMessages[state.teaseCount % CONFIG.teaseMessages.length];
+        state.teaseCount++;
+        const el = document.getElementById("tease-message");
+        el.textContent = msg;
+      });
+      document.getElementById("btn-yes-gift").addEventListener("click", () => {
+        launchConfetti();
+        setTimeout(() => goToScreen(6), 650);
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", init);
+  </script>
+</body>
+</html>
